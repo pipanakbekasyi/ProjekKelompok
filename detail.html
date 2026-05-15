@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Detail Kamar - TS Kost</title>
+  </head>
+
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4 logo-nama" href="index.html"></a>
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link custom-link px-4 py-2 mx-1" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link custom-link px-3 mx-1" href="kamar.html"
+                >Kamar</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link custom-link px-3 mx-1" href="galeri.html"
+                >Galeri</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link custom-link px-3 mx-1" href="kontak.html"
+                >Kontak</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="hero hero-detail text-white d-flex align-items-center">
+      <div class="container text-center">
+        <p class="eyebrow animate-fade mb-1">Detail Kamar</p>
+        <h1 class="display-4 fw-bold animate-fade delay-1" id="judul-kamar">
+          Memuat Tipe...
+        </h1>
+        <p class="lead animate-fade delay-2 text-white-50 small">
+          Detail lengkap dan fasilitas kamar.
+        </p>
+      </div>
+    </section>
+
+    <div class="container mt-n5 mb-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="card border-0 shadow-sm mb-4" style="border-radius: 20px">
+            <div class="card-body p-3">
+              <div class="main-img-container mb-3">
+                <img
+                  id="main-img"
+                  src=""
+                  class="img-fluid w-100 rounded-3"
+                  style="height: 500px; object-fit: cover"
+                />
+              </div>
+              <div class="row g-2" id="thumb-container"></div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-4" style="border-radius: 20px">
+            <div class="card-body p-4 p-md-5">
+              <div
+                class="d-flex justify-content-between align-items-center mb-3"
+              >
+                <div>
+                  <span
+                    id="badge"
+                    class="badge mb-2"
+                    style="
+                      background-color: var(--primary-light);
+                      color: var(--primary);
+                      font-weight: 700;
+                    "
+                  ></span>
+                </div>
+                <div class="text-end">
+                  <h3 class="text-primary fw-bold mb-0" id="harga-kamar"></h3>
+                </div>
+              </div>
+              <hr />
+              <h5 class="fw-bold mb-3">Deskripsi Kamar</h5>
+              <p class="text-muted" id="deskripsi-kamar">
+                Kamar hunian yang bersih dan nyaman, dikelola secara profesional
+                untuk menjamin ketenangan istirahat Anda.
+              </p>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-4" style="border-radius: 20px">
+            <div class="card-body p-4 p-md-5">
+              <h5 class="fw-bold mb-4">Fasilitas yang Tersedia</h5>
+              <div class="row" id="fasilitas-list"></div>
+              <hr class="my-4" />
+              <div class="text-center">
+                <p class="text-muted small mb-3">
+                  Tertarik dengan kamar ini? Hubungi kami sekarang via WhatsApp.
+                </p>
+                <a
+                  id="waBtn"
+                  class="btn btn-primary btn-lg px-5 py-3 fw-bold"
+                  target="_blank"
+                  style="border-radius: 12px"
+                >
+                  Hubungi via WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <h4
+              class="fw-bold mb-3 logo-nama"
+              style="color: var(--primary)"
+            ></h4>
+            <p class="text-white-50">
+              Hunian nyaman dan terjangkau di lokasi strategis. Kami menyediakan
+              kamar bersih, aman, dan lengkap fasilitas untuk kenyamanan Anda
+              sehari-hari.
+            </p>
+          </div>
+
+          <!-- Kolom 2 -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-bold mb-3">NAVIGASI</h5>
+            <ul class="list-unstyled footer-links">
+              <li>
+                <a href="index.html" class="text-white-50 text-decoration-none"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="kamar.html" class="text-white-50 text-decoration-none"
+                  >Kamar</a
+                >
+              </li>
+              <li>
+                <a href="#galeri" class="text-white-50 text-decoration-none"
+                  >Galeri</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="text-white-50 text-decoration-none"
+                  >Kontak</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: -->
+          <div class="col-lg-6 col-md-12">
+            <h5 class="fw-bold mb-3">KONTAK</h5>
+            <div class="contact-info text-white-50">
+              <div class="d-flex align-items-start mb-3">
+                <i
+                  class="bi bi-geo-alt-fill me-3"
+                  style="color: var(--primary)"
+                ></i>
+                <span id="footer-alamat"></span>
+              </div>
+              <div class="d-flex align-items-center mb-3">
+                <i
+                  class="bi bi-telephone-fill me-3"
+                  style="color: var(--primary)"
+                ></i>
+                <span id="footer-telp"></span>
+              </div>
+              <div class="d-flex align-items-center mb-3">
+                <i
+                  class="bi bi-clock-fill me-3"
+                  style="color: var(--primary)"
+                ></i>
+                <span>Senin - Minggu, 08.00 - 20.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="mt-4 mb-4 border-secondary" />
+        <div class="text-center">
+          <p class="small mb-0 text-white-50">
+            © 2026 <span class="logo-nama"></span>. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/detail.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "kost": {
+    "nama": "TS Kost",
+    "lokasi": "Jl. Raya Nurul Ikhwan Blok C No.1, RT.03/RW.05, Tanah Baru, Kec. Bogor Utara, Kota Bogor, Jawa Barat 16154",
+    "deskripsi": "Kost terlengkap, bersih, dan siap jadi rumah kedua anda.",
+    "slogan": "Hunian nyaman dengan mobilitas termudah",
+    "foto": "herobg.jpeg"
+  },
+
+  "pemilik": {
+    "nama": "Tika Solihatin",
+    "telepon": "6281389121786",
+    "instagram": "@tskost"
+  }, 
+  "galeri": {
+    "foto": ["Galeri (1).jpeg", "Galeri (2).jpeg", "Galeri (4).jpeg", "Galeri (5).jpeg", "Galeri (6).jpeg", "Galeri (7).jpeg", "Galeri (8).jpeg", "Galeri (9).jpeg", "Galeri (10).jpeg", "Galeri (11).jpeg"]
+  },
+
+  "kamar": [
+    {
+   "tipe": "Deluxe",
+    "harga": 1500000,
+    "fasilitas": ["Kasur", "Lemari", "Meja", "WiFi", "Kamar Mandi Dalam","Kloset Duduk", "AC","Listik", "Air Siap Minum","TV"],
+    "ukuran": "4x4",
+    "foto": "kamarDepan1.jpeg",
+    "foto_detail": ["kamarDepan1.jpeg", "KamarDepan2.jpeg", "KamarDepan3.jpeg"]
+
+    },
+    {
+      "tipe": "Medium",
+      "harga": 1200000,
+      "fasilitas": ["Kasur", "Lemari", "Meja", "WiFi", "Kamar Mandi dalam","Kloset Duduk", "AC", "Air Siap Minum","TV"],
+      "ukuran": "3x4",
+      "foto": "KamarAc.jpeg",
+      "foto_detail": ["KamarAc.jpeg", "KamarAc2.jpeg", "KamarKipass2.jpeg"]
+    },
+    {
+      "tipe": "Standar",
+      "harga": 1000000,
+      "fasilitas": ["Kasur", "Lemari", "Meja", "WiFi", "Kamar Mandi Dalam","Kloset Duduk" ,"Kipas","Listik", "Air Siap Minum"],
+      "ukuran": "3x4",
+      "foto": "KamarKipass.jpeg",
+      "foto_detail": ["KamarKipass.jpeg", "KamarKipass1.jpeg", "KamarKipass2.jpeg"]
+    },
+    {
+      "tipe": "Standar",
+      "harga": 850000,
+      "fasilitas": ["Kasur", "Lemari", "Meja", "WiFi", "Kamar mandi Dalam","Kloset Jongkok" ,"Kipas","Listik", "Air Siap Minum"],
+      "ukuran": "3x3",
+      "foto": "KamarMandiLuar.jpeg",
+      "foto_detail": ["KamarMandiLuar.jpeg", "KamarMandiLuar.jpeg", "KamarMandiLuar.jpeg"]
+    },
+    {
+      "tipe": "Standar",
+      "harga": 700000,
+      "fasilitas": ["Kasur", "Lemari", "Meja", "WiFi", "Kamar mandi Luar","Kloset Jongkok" ,"Kipas","Listik", "Air Siap Minum"],
+      "ukuran": "3x3",
+      "foto": "KamarKipasH.jpeg",
+      "foto_detail": ["KamarKipasH.jpeg", "KamarKipasH.jpeg", "KamarKipasH.jpeg"]
+    }
+  ]
+}
